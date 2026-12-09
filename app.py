@@ -1,3 +1,3 @@
 # app.py
-GITHUB_TOKEN = "ghp_aB3dE5gH7jK9mN1pQ3sT5vW7yZ9bC1dE3fG5"
+
 print("hello")
