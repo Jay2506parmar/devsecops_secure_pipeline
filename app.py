@@ -1,1 +1,2 @@
+AWS_SECRET_KEY = "AKIAIOSFODNN7EXAMPLE"
 print("hello")
