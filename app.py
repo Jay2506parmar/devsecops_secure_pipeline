@@ -1,2 +1,2 @@
-GITHUB_TOKEN = "ghp_1234567890abcdefghijklmnopqrstuvwxyz"
+
 print("hello")
